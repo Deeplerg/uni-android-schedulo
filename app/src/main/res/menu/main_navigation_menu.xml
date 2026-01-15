@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/today"
+        android:title="@string/today"
+        android:icon="@drawable/baseline_today_24" />
+    <item android:id="@+id/week"
+        android:title="@string/week"
+        android:icon="@drawable/baseline_calendar_view_week_24" />
+</menu>
